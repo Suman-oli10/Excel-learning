@@ -2,13 +2,13 @@
 
 A collection of Excel practice files, examples, and practical exercises developed as part of my learning journey in Microsoft Excel and data analytics.
 
-This repository demonstrates my understanding of Excel through hands-on practice, covering spreadsheet fundamentals, formulas, functions, conditional formatting, and data cleaning techniques.
+This repository demonstrates my understanding of Excel through hands-on practice, covering spreadsheet fundamentals, formulas, functions, conditional formatting, data cleaning, logical functions, sorting, and filtering techniques.
 
 ## Overview
 
-The repository contains practical Excel workbooks covering fundamental Excel concepts and data-cleaning operations. Each worksheet includes relevant examples and step-by-step procedures to make learning and revision easier.
+The repository contains practical Excel workbooks covering fundamental Excel concepts, data-cleaning operations, logical functions, and data organization techniques. Each worksheet includes relevant examples and step-by-step procedures to make learning and revision easier.
 
-The main focus is on developing practical Excel skills for organizing, cleaning, formatting, and analyzing datasets effectively.
+The main focus is on developing practical Excel skills for organizing, cleaning, formatting, sorting, filtering, and analyzing datasets effectively.
 
 ## Topics Covered
 
@@ -19,14 +19,31 @@ The main focus is on developing practical Excel skills for organizing, cleaning,
 - **Random Data Generation:** Using RANDBETWEEN to generate sample values.
 - **Conditional Formatting:** Applying formatting rules to highlight cells based on specific conditions.
 - **Advanced Conditional Formatting:** Exploring advanced formatting techniques and custom rules.
+
 - **Data Cleaning:**
   - Removing duplicate records.
   - Removing blank rows.
   - Removing unnecessary spaces.
-  - Changing text case (UPPER, LOWER, and PROPER).
+  - Changing text case using UPPER, LOWER, and PROPER.
   - Fixing negative values.
   - Splitting data into separate columns.
   - Applying data validation to control data entry.
+
+- **Logical Functions:**
+  - Understanding and applying the IF function.
+  - Using nested IF statements to evaluate multiple conditions.
+  - Applying AND operations to check whether multiple conditions are satisfied.
+  - Applying OR operations to check whether at least one condition is satisfied.
+  - Combining IF with AND and OR functions for logical decision-making.
+
+- **Sorting and Filtering:**
+  - Sorting data in ascending and descending order.
+  - Applying single-level and multiple-level sorting.
+  - Filtering data using Excel's Data tab.
+  - Sorting and filtering datasets using Excel formulas.
+  - Using the SORT function to arrange data.
+  - Using the FILTER function to extract records based on specific conditions.
+  - Using the TAKE function with SORT and FILTER to retrieve a limited number of records, such as the top three highest-paid employees from Kathmandu.
 
 ## Repository Structure
 
@@ -35,17 +52,19 @@ excel-learning/
 │
 ├── Excel_basics.xlsx
 ├── Data_cleaning.xlsx
+├── Logical_Functions.xlsx
+├── Sort_and_filter.xlsx
 │
 └── README.md
 ```
 
 ## Technologies Used
 
-| Technology | Purpose |
-|---|---|
+| **Technology**  | **Purpose** |
+| --------------- | ----------- |
 | Microsoft Excel | Spreadsheet management and data analysis |
-| Git | Version control |
-| GitHub | Repository hosting and progress tracking |
+| Git             | Version control |
+| GitHub          | Repository hosting and progress tracking |
 
 ## Learning Objectives
 
@@ -54,7 +73,9 @@ excel-learning/
 - Apply conditional formatting to highlight important information.
 - Clean and organize raw datasets.
 - Handle missing values, duplicates, unnecessary spaces, and inconsistent data.
-- Use data validation to maintain data accuracy.
+- Use logical functions to evaluate conditions and make decisions.
+- Sort and filter datasets using Excel features and formulas.
+- Analyze data and extract meaningful information.
 - Build practical Excel skills for data analytics.
 
 ## Acknowledgment
