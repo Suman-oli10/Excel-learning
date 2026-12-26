@@ -2,13 +2,13 @@
 
 A collection of Excel practice files, examples, and practical exercises developed as part of my learning journey in Microsoft Excel and data analytics.
 
-This repository demonstrates my understanding of Excel through hands-on practice, covering spreadsheet fundamentals, formulas, functions, conditional formatting, data cleaning, logical functions, sorting, and filtering techniques.
+This repository demonstrates my understanding of Excel through hands-on practice, covering spreadsheet fundamentals, formulas, functions, conditional formatting, data cleaning, logical functions, sorting, filtering, and lookup functions.
 
 ## Overview
 
-The repository contains practical Excel workbooks covering fundamental Excel concepts, data-cleaning operations, logical functions, and data organization techniques. Each worksheet includes relevant examples and step-by-step procedures to make learning and revision easier.
+The repository contains practical Excel workbooks covering fundamental Excel concepts, data-cleaning operations, logical functions, data organization, and lookup techniques. Each worksheet includes relevant examples and step-by-step procedures to make learning and revision easier.
 
-The main focus is on developing practical Excel skills for organizing, cleaning, formatting, sorting, filtering, and analyzing datasets effectively.
+The main focus is on developing practical Excel skills for organizing, cleaning, formatting, sorting, filtering, retrieving, and analyzing datasets effectively.
 
 ## Topics Covered
 
@@ -45,6 +45,12 @@ The main focus is on developing practical Excel skills for organizing, cleaning,
   - Using the FILTER function to extract records based on specific conditions.
   - Using the TAKE function with SORT and FILTER to retrieve a limited number of records, such as the top three highest-paid employees from Kathmandu.
 
+- **Lookup Functions:**
+  - Understanding and applying the VLOOKUP function.
+  - Retrieving employee information using Employee ID.
+  - Performing exact-match lookups.
+  - Retrieving multiple employee details, including name, department, salary, and city.
+
 ## Repository Structure
 
 ```text
@@ -54,6 +60,7 @@ excel-learning/
 ├── Data_cleaning.xlsx
 ├── Logical_Functions.xlsx
 ├── Sort_and_filter.xlsx
+├── V-LookUP_Match_and_Index.xlsx
 │
 └── README.md
 ```
@@ -75,6 +82,7 @@ excel-learning/
 - Handle missing values, duplicates, unnecessary spaces, and inconsistent data.
 - Use logical functions to evaluate conditions and make decisions.
 - Sort and filter datasets using Excel features and formulas.
+- Retrieve specific information using lookup functions.
 - Analyze data and extract meaningful information.
 - Build practical Excel skills for data analytics.
 
